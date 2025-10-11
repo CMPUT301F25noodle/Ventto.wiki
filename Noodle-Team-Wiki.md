@@ -13,7 +13,7 @@ Welcome to team noodle's wiki!
 
 ## Deliverables
 
-# Part 2
+### Part 2
 * [Product Backlog]
 * [UI Mockup and Storyboard]
 * [CRC Cards]
