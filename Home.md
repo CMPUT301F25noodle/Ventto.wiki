@@ -14,6 +14,6 @@ Welcome to the noodle-ramen wiki!
 ***
 
 ### Project Part 2 Deliverables
-* [Product Backlog]()
+* [Product Backlog](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/Product-Backlog)
 * [User Interface Mockup and Storyboard]
 * [Work Distribution]
