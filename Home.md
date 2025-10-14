@@ -16,5 +16,5 @@ Welcome to the noodle-ramen wiki!
 ### Project Part 2 Deliverables
 * [Product Backlog](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/Product-Backlog)
 * [User Interface Mockup and Storyboard]
-* [CRC Cards]()
+* [CRC Cards](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/CRC-Cards)
 * [Work Distribution]
