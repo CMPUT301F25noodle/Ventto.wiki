@@ -1,0 +1,6 @@
+- Create sub issues from the user story issues.
+- Add more arrows and consistency in the UI story board.
+- Combine all organizer classes (Poster Manager & Profile Manager)
+- Consider splitting up Profile Class to 3 different classes (User, Admin, Organizer)
+- Images CRC card
+- Divide Event Database to Event Database and User Database
