@@ -1,6 +1,6 @@
-![](https://github.com/CMPUT301F25noodle/noodle-ramen/blob/main/doc/UI-Mockup.png)
+![](https://github.com/CMPUT301F25noodle/noodle-ramen/blob/main/doc/UI-Mockup1.png)
 ![](https://github.com/CMPUT301F25noodle/noodle-ramen/blob/main/doc/UI-Mockup2.png)
 ![](https://github.com/CMPUT301F25noodle/noodle-ramen/blob/main/doc/UI-Mockup3.png)
-![](https://github.com/CMPUT301F25noodle/noodle-ramen/blob/main/doc/UI-Mockup4.png)
+![](https://github.com/CMPUT301F25noodle/noodle-ramen/blob/main/doc/UI-Mockup.png)
 ![](https://github.com/CMPUT301F25noodle/noodle-ramen/blob/main/doc/UI-Mockup5.png)
 ![](https://github.com/CMPUT301F25noodle/noodle-ramen/blob/main/doc/UI-Mockup6.png)
