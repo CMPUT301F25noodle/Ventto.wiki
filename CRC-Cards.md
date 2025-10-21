@@ -6,7 +6,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Allows a user to join and leave for events<br>- List all user phones on an event Waitlist<br>- Heir<br>- Provide count of entrants on waitlist<br>- Maintains waitlist as entrants drop | - Event<br>- Entrant<br>- GeoLocationService<br>- Entrant |
+| - Allows a user to join and leave for events<br>- List all user phones on an event Waitlist<br>- Heir<br>- Provide count of entrants on waitlist<br>- Maintains waitlist as entrants drop<br>- Heir | - Event<br>- Entrant<br>- LotteryEngine<br>- Admin<br>- Organizer |
 
 ---
 
@@ -14,7 +14,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Maintain event details (Title, time, location organizer)<br>- Event status tracking<br>- Enforce registration window and waitlist capacity<br>- Sends event-related criteria<br>- Track number of entrants<br>- Join multiple locations<br>- Confirm selected entrant<br>- Interests and availability<br>- Handle poster upload/update | - Admin<br>- GeoLocationService<br>- GeoLocationService<br>- Entrant<br>- PosterManager<br>- PosterManager<br>- FilterCriteria<br>- EventDataBase<br>- RegistrationWindow |
+| - Maintain event details (Title, time, location organizer)<br>- Event status tracking<br>- Enforce registration window and waitlist<br>- Sends event-related criteria<br>- Track number of entrants<br>- Join multiple locations<br>- Confirm selected entrant<br>- Interests and availability<br>- Handle poster upload/update | - Admin<br>- GeoLocationService<br>- GeoLocationService<br>- Entrant<br>- Organizer<br>- Organizer<br>- FilterCriteria<br>- EventDataBase<br>- RegistrationWindow |
 
 ---
 
@@ -22,15 +22,15 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - List all events, entrants, waitlist info<br>- Store QR codes, posters, and registration windows, log<br>- log data of scanned QR codes<br>- entrant history<br>- Provide queries for viewing entrant lists and counts | - Event<br>- Entrant<br>- Event<br>- Admin<br>- PosterManager<br>- LotteryEngine<br>- RegistrationWindow<br>- ProfileManager |
+| - List all events, entrants, waitlist info<br>- Store QR codes, posters, and registration windows, log<br>- log data of scanned QR codes<br>- entrant history<br>- Provide queries for viewing entrant lists and counts | - Event<br>- Entrant<br>- Event<br>- QrCode<br>- Admin<br>- Organizer<br>- LotteryEngine<br>- RegistrationWindow<br>- FilterCriteria |
 
 ---
 
-## Profile
+## RegistrationWindow
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Create/Update/Delete profile info (name, email, phone number)<br>- Link device identity<br>- Mandatory history<br>- Manage authentication details | - Entrant<br>- Notifier<br>- Authentication<br>- ProfileManager |
+| - Define and validate registration start/end times<br>- Display timestamps on event pages<br>- Prevent signup outside active window | - Event<br>- EventDataBase<br>- Admin |
 
 ---
 
@@ -38,7 +38,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Join/Leave waitlist<br>- Accept/Decline event invitation<br>- Notify preferences<br>- Retry in lottery when invited entrant declines<br>- Scan QR code history and list<br>- Manage notification preferences<br>- Sign up via QR<br>- Authenticate device | - Event<br>- Waitlist<br>- Notifier<br>- Profile<br>- EventDataBase<br>- QrCode<br>- Authentication |
+| - Join/Leave waitlist<br>- Accept/Decline event invitation<br>- Notify preferences<br>- Retry in lottery when invited entrant declines<br>- Scan QR code history and list<br>- Manage notification preferences<br>- Sign up via QR<br>- Authenticate device | - Event<br>- EventDataBase<br>- Notifier<br>- Organizer<br>- Admin<br>- QrCode<br>- Authentication<br>- GeoLocationService |
 
 ---
 
@@ -46,7 +46,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Encapsulate filters (location-based, geolocation availability)<br>- Apply filters when listing or searching events<br>- Entrant interests come from profiles | - Event<br>- EventDataBase<br>- Event<br>- ProfileManager |
+| - Encapsulate filters (location-based, geolocation availability)<br>- Apply filters when listing or searching events<br>- Entrant interests come from profiles | - Event<br>- EventDataBase<br>- Admin |
 
 ---
 
@@ -54,15 +54,15 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Generate QR for each event<br>- Link QR to event details page<br>- Expire QR when event ends | - Event<br>- EventDataBase<br>- Entrant<br>- ProfileManager |
+| - Generate QR for each event<br>- Link QR to event details page<br>- Expire QR when event ends | - Event<br>- EventDataBase<br>- Entrant<br>- Organizer |
 
 ---
 
-## Admin
+## Authentication
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Create and manage events<br>- Browse all events, entrants<br>- Admin-level event functions<br>- Upload/Update event posters<br>- Delete events, profiles<br>- Remove entrants from the same size<br>- View entrant lists | - Event<br>- EventDataBase<br>- Event<br>- GeoLocationService<br>- PosterManager<br>- Entrant<br>- RegistrationWindow<br>- Profile<br>- ProfileManager<br>- FilterCriteria |
+| - Authenticate entrant using device passkey<br>- Stay manual login using phone/email<br>- Register device credentials securely | - Entrant<br>- User<br>- Organizer |
 
 ---
 
@@ -70,7 +70,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Play lottery draws<br>- Handle lost/draw<br>- Generate waiting list<br>- Select entrants based on criteria<br>- Select entrants size for selection<br>- Updates EventDataBase with lottery results | - Waitlist<br>- Event<br>- EventDataBase<br>- Entrant<br>- FilterCriteria<br>- Admin |
+| - Play lottery draws<br>- Handle win/waitlist<br>- Select entrants based on criteria<br>- Select entrants size for selection<br>- Updates EventDataBase with lottery results | - Waitlist<br>- Event<br>- EventDataBase<br>- Entrant<br>- FilterCriteria<br>- Admin |
 
 ---
 
@@ -78,7 +78,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - send win/lose notifications<br>- Handle opt-out/opt-in preferences<br>- Process notifications<br>- For admin view, log all notifications sent | - Entrant<br>- Event<br>- LotteryEngine<br>- Admin<br>- NotificationLog |
+| - send win/lose notifications<br>- handle opt-out/opt-in preferences<br>- show toast notifications<br>- For admin view, log all notifications sent<br>- Send notifications to all in waiting list and entrants | - Entrant<br>- Event<br>- LotteryEngine<br>- Admin<br>- NotificationLog<br>- Waitlist |
 
 ---
 
@@ -86,7 +86,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Store all notifiers to entrants<br>- Allow admin to review logs<br>- Maintain timestamp | - EventDataBase<br>- Notifier<br>- Admin |
+| - Store all notifiers to entrants<br>- Allow admin to review logs<br>- Maintain timestamp<br>- Inform users in Notification Logs | - EventDataBase<br>- Notifier<br>- Admin<br>- Organizer |
 
 ---
 
@@ -98,32 +98,32 @@
 
 ---
 
-## RegistrationWindow
+## User
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Define and validate registration start/end times<br>- Display timestamps on event page<br>- Prevent signup outside active window | - Event<br>- EventDataBase<br>- Admin |
+| - Create/update personal profile/image, phone num.<br>- Join events, leave, cancel<br>- Join events, manage preferences<br>- View event details<br>- Receive/view waitlist<br>- View overall participation history across events<br>- sends user-level notifications | - UserDatabase<br>- Entrant<br>- Event<br>- Authentication<br>- Notifier |
 
 ---
 
-## ProfileManager
+## UserDatabase
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Create/Update/Delete profiles<br>- Admin remove profiles<br>- Admin browse profiles<br>- Sync entrant data with database | - Admin<br>- Entrant<br>- Event<br>- EventDataBase |
+| - Store user profiles<br>- Manage authentication and linked accounts<br>- Sync entrant history and participation data | - Entrant<br>- User<br>- Admin<br>- Organizer<br>- Authentication |
 
 ---
 
-## PosterManager
+## Organizer
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Upload/update and store event posters<br>- Validate and store data in database | - Event<br>- EventDataBase<br>- Admin |
+| - Create/update/events User profile/profile, manage)<br>- Join events, manage profiles<br>- Update/upload and sync event posters to database<br>- Manage organizer event data in database<br>- Send notifications to all selected/on waitlist/cancelled entrants | - Event<br>- EventDataBase<br>- Event<br>- UserDatabase<br>- Profile<br>- Admin<br>- Notifier<br>- Entrant<br>- Waitlist<br>- Authentication |
 
 ---
 
-## Authentication
+## Admin
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Authenticate entrant using QTP or device passkey<br>- Stay manual login using phone/email<br>- Register device credentials securely | - Entrant<br>- Profile |
+| - Create and manage events<br>- Browse and update user and event information<br>- Set registration windows<br>- Upload/Update event posters<br>- Delete events, profiles<br>- Remove entrants from the same size<br>- View entrant lists<br>- Access notification logs from organizer<br>- Remove violated organizers | - Event<br>- EventDataBase<br>- EventDataBase<br>- LotteryEngine<br>- GeoLocationService<br>- PosterManager<br>- RegistrationWindow<br>- User<br>- Organizer<br>- Authentication<br>- NotificationLog<br>- Organizer |
