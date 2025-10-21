@@ -18,4 +18,4 @@ Welcome to the noodle-ramen wiki!
 * [User Interface Mockup](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UI-Page-Mockups)
 * [User Interface Storyboard](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UI-Storyboard)
 * [CRC Cards](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/CRC-Cards)
-* [Work Distribution]
+* [Work Distribution](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/Work-Distribution)
