@@ -6,7 +6,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Allows a user to join and leave for events<br>- List all user phones on an event Waitlist<br>- Heir<br>- Provide count of entrants on waitlist<br>- Maintains waitlist as entrants drop<br>- Heir | - Event<br>- Entrant<br>- LotteryEngine<br>- Admin<br>- Organizer |
+| - Allows a user to join and leave for events<br>- List all user phones on an event Waitlist<br>- When user presses on an event, it pops up in Event dialog<br>- Provide count of entrants on waitlist<br>- Maintains waitlist as entrants drop<br>- Heir | - Event<br>- Entrant<br>- LotteryEngine<br>- Admin<br>- Organizer |
 
 ---
 
