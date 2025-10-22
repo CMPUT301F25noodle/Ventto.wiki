@@ -22,7 +22,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - List all events, entrants, waitlist info<br>- Store QR codes, posters, and registration windows, log notifications, lottery results, entrant history<br>- Provide queries for viewing entrant lists and counts | - Event<br>- Entrant<br>- QrCode<br>- Admin<br>- Organizer<br>- LotteryEngine<br>- RegistrationWindow<br>- FilterCriteria |
+| - List all events, entrants, waitlist info<br>- Store QR codes, posters, and registration windows, log notifications, lottery results, entrant history<br>- Provide queries for viewing entrant lists and counts | - Event<br>- Entrant<br>- QrCode<br>- Admin<br>- Organizer<br>- LotteryEngine<br>- RegistrationWindow<br>- FilterCriteria  |
 
 ---
 
@@ -126,4 +126,4 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Create and manage events<br>- Browse and update user and event information<br>- Set registration windows<br>- Upload/Update event posters<br>- Delete events, profiles<br>- Remove entrants from the same size<br>- View entrant lists<br>- Access notification logs from organizer<br>- Remove violated organizers | - Event<br>- EventDataBase<br>- EventDataBase<br>- LotteryEngine<br>- GeoLocationService<br>- PosterManager<br>- RegistrationWindow<br>- User<br>- Organizer<br>- Authentication<br>- NotificationLog<br>- Organizer |
+| - Create and manage events<br>- Browse and update user and event information<br>- Set registration windows<br>- Upload/Update event posters<br>- Delete events, profiles<br>- Remove entrants from the same size<br>- View entrant lists<br>- Access notification logs from organizer<br>- Remove violated organizers | - Event<br>- EventDataBase<br>- LotteryEngine<br>- GeoLocationService<br>- PosterManager<br>- RegistrationWindow<br>- User<br>- Authentication<br>- NotificationLog<br>- Organizer |
