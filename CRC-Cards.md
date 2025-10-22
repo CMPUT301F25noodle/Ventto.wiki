@@ -14,7 +14,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Maintain event details (Title, time, location organizer)<br>- Event status tracking<br>- Enforce registration window and waitlist<br>- Sends event-related criteria<br>- Track number of entrants<br>- Join multiple locations<br>- Confirm selected entrant<br>- Interests and availability<br>- Handle poster upload/update | - Admin<br>- GeoLocationService<br>- GeoLocationService<br>- Entrant<br>- Organizer<br>- Organizer<br>- FilterCriteria<br>- EventDataBase<br>- RegistrationWindow |
+| - Maintain event details (Title, time, location organizer)<br>- Event status tracking<br>- Enforce registration window and waitlist<br>- Sends event-related criteria<br>- Track number of entrants<br>- Join multiple locations<br>- Confirm selected entrant<br>- Interests and availability<br>- Handle poster upload/update | - Admin<br>- GeoLocationService<br>- Entrant<br>- Organizer<br>- FilterCriteria<br>- EventDataBase<br>- RegistrationWindow |
 
 ---
 
