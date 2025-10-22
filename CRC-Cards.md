@@ -22,7 +22,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - List all events, entrants, waitlist info<br>- Store QR codes, posters, and registration windows, log<br>- log data of scanned QR codes<br>- entrant history<br>- Provide queries for viewing entrant lists and counts | - Event<br>- Entrant<br>- Event<br>- QrCode<br>- Admin<br>- Organizer<br>- LotteryEngine<br>- RegistrationWindow<br>- FilterCriteria |
+| - List all events, entrants, waitlist info<br>- Store QR codes, posters, and registration windows, log notifications, lottery results, entrant history<br>- Provide queries for viewing entrant lists and counts | - Event<br>- Entrant<br>- QrCode<br>- Admin<br>- Organizer<br>- LotteryEngine<br>- RegistrationWindow<br>- FilterCriteria |
 
 ---
 
