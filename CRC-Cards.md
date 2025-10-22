@@ -22,7 +22,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - List all events, entrants, waitlist info<br>- Store QR codes, posters, and registration windows, log notifications, lottery results, entrant history<br>- Provide queries for viewing entrant lists and counts | - Event<br>- Entrant<br>- QrCode<br>- Admin<br>- Organizer<br>- LotteryEngine<br>- RegistrationWindow<br>- FilterCriteria  |
+| - List all events, entrants, waitlist info<br>- Store QR codes, posters, and registration windows, log notifications, lottery results, entrant history<br>- Provide queries for viewing entrant lists and counts | - Event<br>- Entrant<br>- QrCode<br>- Admin<br>- Organizer<br>- LotteryEngine<br>- RegistrationWindow<br> - FilterCriteria  |
 
 ---
 
@@ -102,7 +102,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Create/update personal profile/image, phone num.<br>- Join events, leave, cancel<br>- Join events, manage preferences<br>- View event details<br>- Receive/view waitlist<br>- View overall participation history across events<br>- sends user-level notifications | - UserDatabase<br>- Entrant<br>- Event<br>- Authentication<br>- Notifier |
+| - Create/update personal profile/image, phone num.<br>- Join events, leave, cancel<br>- Join events, manage preferences<br>- View event details<br>- Receive/view waitlist<br>- View overall participation history across events<br>- Sends user-level notifications | - UserDatabase<br>- Entrant<br>- Event<br>- Authentication<br>- Notifier |
 
 ---
 
@@ -118,7 +118,7 @@
 
 | Responsibility | Collaborators |
 |----------------|---------------|
-| - Create/update/events User profile/profile, manage)<br>- Join events, manage profiles<br>- Update/upload and sync event posters to database<br>- Manage organizer event data in database<br>- Send notifications to all selected/on waitlist/cancelled entrants | - Event<br>- EventDataBase<br>- Event<br>- UserDatabase<br>- Profile<br>- Admin<br>- Notifier<br>- Entrant<br>- Waitlist<br>- Authentication |
+| - Create/update/events User profile/profile, manage)<br>- Join events, manage profiles<br>- Update/upload and sync event posters to database<br>- Manage organizer event data in database<br>- Send notifications to all selected/on waitlist/cancelled entrants | - Event<br>- EventDataBase<br>- User<br>- UserDatabase<br>- Profile<br>- Admin<br>- Notifier<br>- Entrant<br>- Waitlist<br>- Authentication |
 
 ---
 
