@@ -5,3 +5,13 @@
 * Lawrence Velilla - Helped organize, combine UI screens and finished UI Storyboard. Made the Github project board and helped fill out the product backlog and the feature functionalities. Communicated with the team throughout the project to ensure project clarity. Present during the Team Meeting on October 16th.
 * Ibrahim Warsame - Designed the UI for Organizers. Present during the Team Meeting on October 16th
 * Mataab Ibrahim - Designed the UI for Admins. Communicated with the team to ensure work clarity. Present during the Team Meeting on October 16th
+
+## Part 3
+> Week 1 (Oct 27 - Nov 2)
+Lawrence Velilla - Events Screen and Login Page
+Jana Sleiman - Landing Page UI
+Junseok Song - Connecting the UI buttons
+Ibrahim Warsame - Connecting the UI buttons
+Angad Chahil - Setup Team Database and connected to our program
+Mataab - Sign-up Page
+
