@@ -24,7 +24,7 @@ Welcome to the noodle-ramen wiki!
 ***
 
 ### Project Part 3 Deliverables
-* Work Division
+* [Work Division](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/Work-Division)
 * [UML](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UML-Design)
 * [Product Backlog](https://github.com/orgs/CMPUT301F25noodle/projects/1)
 * [User Interface Mockup](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UI-Page-Mockups)
