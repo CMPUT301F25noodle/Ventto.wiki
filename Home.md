@@ -22,5 +22,5 @@ Welcome to the noodle-ramen wiki!
 
 ***
 
-### Project Part 3
+### Project Part 3 Deliverables
 * Work Division
