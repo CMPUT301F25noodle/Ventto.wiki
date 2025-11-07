@@ -1,3 +1,4 @@
+## Completed
 * US 02.02.03
 * US 01.04.03
 * US 01.01.03
@@ -18,3 +19,6 @@
 * US 02.01.04
 * US 02.03.01
 * US 02.05.01
+
+## In progress
+https://github.com/orgs/CMPUT301F25noodle/projects/1
