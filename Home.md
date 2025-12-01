@@ -30,3 +30,7 @@ Welcome to the noodle-ramen wiki!
 * [User Interface Mockup](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UI-Page-Mockups)
 * [User Interface Storyboard](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UI-Storyboard)
 * [User Stories](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/User-Stories-%E2%80%90-Project-Part-3)
+
+***
+
+### Project Part 3 Deliverables
