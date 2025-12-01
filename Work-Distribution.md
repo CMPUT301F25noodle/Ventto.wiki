@@ -36,12 +36,12 @@
        * Event management page - all the download csv, the draw lottery, all its functionality.
 
 
-* Junseok Song: Present during the Team Meetings on November 20th.
+* Junseok Song: Worked on QR code generation. Present during the Team Meetings on November 20th.
 
 * Jana Sleiman: I worked on front end for the organizer event management page, figma storyboard and mockups, fixed up our edit profile page, worked on our wiki. Present during the Team Meetings on November 20th and November 27th.
 
-* Mataab Ibrahim: Present during the Team Meetings on November 20th and November 27th.
+* Mataab Ibrahim: Worked on Admin stuff. Present during the Team Meetings on November 20th and November 27th.
 
-* Ibrahim Warsame: Present during the Team Meetings on November 20th and November 27th.
+* Ibrahim Warsame: Worked on Admin stuff. Present during the Team Meetings on November 20th and November 27th.
 
 
