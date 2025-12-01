@@ -34,3 +34,4 @@ Welcome to the noodle-ramen wiki!
 ***
 
 ### Project Part 4 Deliverables
+* [Work Division](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/Work-Distribution)
