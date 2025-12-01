@@ -1,4 +1,4 @@
-##User:
+## User:
 
 US 01.01.01 As an entrant, I want to join the waiting list for a specific event
 
@@ -38,7 +38,7 @@ US 01.06.02 As an entrant I want to be able to be sign up for an event by from t
 
 US 01.07.01 As an entrant, I want to be identified by my device, so that I don't have to use a username and password.
 
-##Organizer:
+## Organizer:
 
 US 02.01.01 As an organizer I want to create a new event and generate a unique promotional QR code that links to the event description and event poster in the app.
 
@@ -79,7 +79,7 @@ US 02.07.02 As an organizer I want to send notifications to all selected entrant
 
 US 02.07.03 As an organizer I want to send a notification to all cancelled entrants
 
-##Admin:
+## Admin:
 
 US 03.01.01 As an administrator, I want to be able to remove events.
 
