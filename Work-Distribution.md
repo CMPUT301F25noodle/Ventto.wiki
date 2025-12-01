@@ -38,7 +38,7 @@
 
 * Junseok Song: Present during the Team Meetings on November 20th.
 
-* Jana Sleiman: Present during the Team Meetings on November 20th and November 27th.
+* Jana Sleiman: I worked on front end for the organizer event management page, figma storyboard and mockups, fixed up our edit profile page, worked on our wiki. Present during the Team Meetings on November 20th and November 27th.
 
 * Mataab Ibrahim: Present during the Team Meetings on November 20th and November 27th.
 
