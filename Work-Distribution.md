@@ -30,7 +30,11 @@
         * Fixed minor bugs like routing issues for the querying of Notification Logs for the Admin Log Pages and applying the new logo to the app activities and fragments.
         * I was going to work on additional features like visual indicators of filters through bubbles but ran out of time
 
-* Angad Chahil: Present during the Team Meetings on November 20th and November 27th.
+* Angad Chahil: Present during the Team Meetings on November 20th and November 27th. 
+       * Made major bug fixes to old code to make it more modular 
+       * Geolocation - added the google maps api, connected it to the event creation page so it fills in with a suggestion from google Place API 
+       * Event management page - all the download csv, the draw lottery, all its functionality.
+
 
 * Junseok Song: Present during the Team Meetings on November 20th.
 
