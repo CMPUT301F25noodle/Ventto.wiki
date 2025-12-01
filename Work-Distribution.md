@@ -29,9 +29,15 @@
         * I figured out the routing of the Event Histories for users and implemented the Event History page that shows the won, lost, and pending events of the user. 
         * Fixed minor bugs like routing issues for the querying of Notification Logs for the Admin Log Pages and applying the new logo to the app activities and fragments.
         * I was going to work on additional features like visual indicators of filters through bubbles but ran out of time
+
 * Angad Chahil: Present during the Team Meetings on November 20th and November 27th.
+
 * Junseok Song: Present during the Team Meetings on November 20th.
+
 * Jana Sleiman: Present during the Team Meetings on November 20th and November 27th.
+
 * Mataab Ibrahim: Present during the Team Meetings on November 20th and November 27th.
+
 * Ibrahim Warsame: Present during the Team Meetings on November 20th and November 27th.
+
 
