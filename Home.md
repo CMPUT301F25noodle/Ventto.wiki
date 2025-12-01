@@ -38,3 +38,4 @@ Welcome to the noodle-ramen wiki!
 * [User Interface Mockup](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UI-Final-Mockups)
 * [UML](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UML-Design)
 * [Product Backlog](https://github.com/orgs/CMPUT301F25noodle/projects/1)
+* [User Interface Storyboard](https://github.com/CMPUT301F25noodle/noodle-ramen/wiki/UI-Final-Storyboard)
