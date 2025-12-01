@@ -15,3 +15,12 @@
 * Angad Chahil: Setup Team Database and connected to our program - Set up Firebase, helped with navigation, merging and test cases. Present during the Team Meeting on October 30th and November 6th.
 * Mataab Ibrahim: Sign-up Page - Created front end. Created My Events and worked on test cases. Helped with UML Diagram. Present during the Team Meeting on October 30th and November 6th.
 
+## Part 4
+> Nov 3 - Dec 1
+* Lawrence Velilla: Present during the Team Meetings on November 20th and November 27th.
+* Angad Chahil: Present during the Team Meetings on November 20th and November 27th.
+* Junseok Song: Present during the Team Meetings on November 20th.
+* Jana Sleiman: Present during the Team Meetings on November 20th and November 27th.
+* Mataab Ibrahim: Present during the Team Meetings on November 20th and November 27th.
+* Ibrahim Warsame: Present during the Team Meetings on November 20th and November 27th.
+
